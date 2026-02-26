@@ -1,0 +1,9 @@
+C:\Users\Matt\source\repos\TurnOnHeadlights\obj\Debug\TurnOnHeadlights.csproj.AssemblyReference.cache
+C:\Users\Matt\source\repos\TurnOnHeadlights\obj\Debug\TurnOnHeadlights.csproj.CoreCompileInputs.cache
+C:\Users\Matt\source\repos\TurnOnHeadlights\bin\Debug\TurnOnHeadlights.dll
+C:\Users\Matt\source\repos\TurnOnHeadlights\bin\Debug\TurnOnHeadlights.pdb
+C:\Users\Matt\source\repos\TurnOnHeadlights\bin\Debug\RagePluginHookSDK.dll
+C:\Users\Matt\source\repos\TurnOnHeadlights\bin\Debug\ScriptHookVDotNet3.dll
+C:\Users\Matt\source\repos\TurnOnHeadlights\obj\Debug\TurnOnHeadlights.csproj.CopyComplete
+C:\Users\Matt\source\repos\TurnOnHeadlights\obj\Debug\TurnOnHeadlights.dll
+C:\Users\Matt\source\repos\TurnOnHeadlights\obj\Debug\TurnOnHeadlights.pdb
